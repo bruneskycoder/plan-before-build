@@ -17,6 +17,21 @@
 | 6. Aprobación | No se escribe código sin OK (en los niveles estándar y profundo) |
 | 7–8. Ejecutar y verificar | Pasos chicos, desvíos según su impacto, pruebas automáticas con evidencia + checklist manual |
 
+## Antes y después
+
+Mismo pedido en los dos casos: *«haceme un script que ordene mis fotos por fecha»*.
+
+| Respuesta típica sin la skill | Con la skill (plan-before-build) |
+|---|---|
+| Escribe el script de una y lo entrega | Triage: lo clasifica **estándar** (toca datos propios, con backup) y lo justifica en una línea |
+| Elige sola la fecha y la carpeta de destino | Entiende el problema y mira lo que ya existe antes de proponer solución |
+| No pregunta nada | 1–2 rondas de preguntas con opciones: ¿copiar o mover?, ¿qué fecha usar?, ¿qué hacer con las fotos sin fecha? |
+| No deja nada escrito para retomar | Compara 2–3 enfoques y recomienda uno con su criterio |
+| No hay paso de aprobación | Escribe `PLAN.md` con pasos verificables y **espera tu OK** antes de tocar una foto |
+| Dice que funciona sin mostrar prueba | Ejecuta con datos de ejemplo, incluido un caso borde, muestra la evidencia y deja una checklist para probarlo sin leer código |
+
+*La columna de la izquierda es ilustrativa, no una medición.*
+
 ## Principios
 
 Analizar antes de hacer · respetar cómo se viene trabajando · reutilizar al máximo e inventar lo mínimo · lo más simple que funcione · mantenible y documentado.
